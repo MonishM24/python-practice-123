@@ -1,4 +1,4 @@
-
+print("Welcome to My Calculator!")
 a = float(input("Enter first number: "))
 b = float(input("Enter second number: "))
 
